@@ -1,0 +1,42 @@
+recipients:
+  - name: "Father"
+    age: 65
+    relation: "Father"
+    interests:
+      - "Guitars"
+      - "Cars"
+      - "Music"
+    budget: 50
+    additional_details: "He loves music and plays guitar and already has too many guitar picks. He drives an old jeep. I recently got him some meta glasses which he really likes."
+
+  - name: "Mother"
+    age: 60
+    relation: "Mother"
+    interests:
+      - "Christianity"
+      - "Lighthouses"
+      - "Sailing"
+    budget: 50
+    additional_details: "This is a description for a mother"
+
+  - name: "Sister 1"
+    age: 22
+    relation: "Sister"
+    interests:
+      - "Softball"
+      - "Indoor plants"
+      - "Tiktok"
+      - "Christianity"
+    budget: 40
+    additional_details: "She just got her driver's license and just bought her first car, its a big deal, even though shes so old to finally be getting one. She used to play softball in high school, but doesnt anymore."
+
+  - name: "Sister 2"
+    age: 18
+    relation: "Sister"
+    interests:
+      - "Hair styles"
+      - "Zach bryan"
+      - "Makeup"
+    budget: 40
+    additional_details: "She finished beauty school and is now trying to be a full time hair stylist. She has a boyfriend she's dated for a long time. She exclusively listens to country music, specifically zach byran"
+
